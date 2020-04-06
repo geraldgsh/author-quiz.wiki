@@ -62,3 +62,16 @@ added 12 packages from 6 contributors, removed 17 packages and audited 1028184 p
 
 found 0 vulnerabilities
 ```
+
+Install Redux
+
+```
+$ npm install redux react-redux
++ redux@4.0.5
++ react-redux@7.2.0
+added 3 packages from 2 contributors and removed 17 packages in 21.986s
+
+70 packages are looking for funding
+  run `npm fund` for details
+
+```
