@@ -49,3 +49,16 @@ added 476 packages from 113 contributors, removed 13 packages, updated 37 packag
 
 found 0 vulnerabilities
 ```
+
+Install React Router
+
+```
+$ npm install react-router-dom
++ react-router-dom@5.1.2
+added 12 packages from 6 contributors, removed 17 packages and audited 1028184 packages in 13.769s
+
+70 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
