@@ -21,3 +21,17 @@ removed 7 packages, updated 1 package and audited 1279334 packages in 20.013s
 60 packages are looking for funding
   run `npm fund` for details
 ```
+
+Install Enzyme
+
+```
+$ npm install enzyme enzyme-adapter-react-16 --save-dev
++ enzyme-adapter-react-16@1.15.2
++ enzyme@3.11.0
+added 33 packages from 22 contributors, removed 7 packages and audited 1028132 packages in 15.289s
+
+70 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
