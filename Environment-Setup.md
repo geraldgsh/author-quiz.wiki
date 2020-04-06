@@ -35,3 +35,17 @@ added 33 packages from 22 contributors, removed 7 packages and audited 1028132 p
 
 found 0 vulnerabilities
 ```
+
+Install Jest
+
+```
+$ npm i jest --save-dev
++ jest@25.2.7
+added 476 packages from 113 contributors, removed 13 packages, updated 37 packages, moved 5 packages and audited 1277230
+ packages in 35.072s
+
+72 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+```
