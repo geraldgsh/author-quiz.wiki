@@ -1,3 +1,10 @@
+Alternative to create an App
+
+```
+npm init react-app my-app
+```
+
+
 ```
 npx create-react-app author-quiz
 
